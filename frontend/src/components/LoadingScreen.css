@@ -1,0 +1,117 @@
+.loading-container {
+  display: flex;
+
+  justify-content: center;
+
+  margin-top: 40px;
+
+  animation: fade 0.5s;
+}
+
+.loading-card {
+  width: 700px;
+
+  max-width: 90%;
+
+  background: rgba(18, 30, 24, 0.88);
+
+  border: 1px solid rgba(74, 222, 128, 0.35);
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  color: white;
+
+  text-align: center;
+
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.55);
+}
+
+.loader {
+  width: 70px;
+
+  height: 70px;
+
+  margin: auto;
+
+  border: 6px solid rgba(255, 255, 255, 0.2);
+
+  border-top: 6px solid #4ade80;
+
+  border-radius: 50%;
+
+  animation: spin 1s linear infinite;
+}
+
+.loading-card h2 {
+  margin-top: 25px;
+
+  color: #4ade80;
+}
+
+.loading-card p {
+  margin: 14px 0;
+
+  color: #d1d5db;
+
+  font-size: 16px;
+}
+
+.loading-bar {
+  margin-top: 30px;
+
+  height: 12px;
+
+  background: #263238;
+
+  border-radius: 50px;
+
+  overflow: hidden;
+}
+
+.loading-progress {
+  height: 100%;
+
+  width: 100%;
+
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+
+  animation: progress 2.5s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes progress {
+  0% {
+    width: 0%;
+  }
+
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,72 @@
+.info-section{
+
+    width:90%;
+
+    max-width:1100px;
+
+    margin:40px auto;
+
+}
+
+.wiki-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border-radius:20px;
+    padding:35px;
+    color:white;
+    box-shadow:0 15px 30px rgba(0,0,0,.35);
+}
+
+.wiki-card h2{
+
+    color:#2e7d32;
+
+    margin-bottom:15px;
+
+}
+
+.wiki-card h3{
+
+    font-size:32px;
+
+    margin-bottom:20px;
+
+}
+
+.wiki-card p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#444;
+
+    text-align:justify;
+
+}
+
+.wiki-button{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:14px 28px;
+
+    background:#2e7d32;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.wiki-button:hover{
+
+    background:#1b5e20;
+
+}

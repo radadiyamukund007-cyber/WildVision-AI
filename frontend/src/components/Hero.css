@@ -1,0 +1,117 @@
+.upload-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  width: 100%;
+}
+
+.upload-icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+  animation: fadeUp 1s ease;
+}
+
+.upload-card h2 {
+  font-size: 50px;
+  color: #fff;
+  margin-bottom: 20px;
+  animation: fadeUp 1s ease;
+}
+
+.subtitle {
+  font-size: 24px;
+  color: #81c784;
+  margin-bottom: 20px;
+  animation: fadeUp 1.3s ease;
+}
+
+.instruction {
+  font-size: 18px;
+  color: #eee;
+  margin-bottom: 30px;
+  animation: fadeUp 1.6s ease;
+}
+
+.drop-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 30px;
+  border: 2px dashed #81c784;
+  border-radius: 15px;
+  background: rgba(129, 199, 132, 0.05);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: fadeUp 2s ease;
+}
+
+.drop-zone:hover {
+  background: rgba(129, 199, 132, 0.15);
+  border-color: #66bb6a;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.drop-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.file-types {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 20px;
+}
+
+.browse-btn {
+  padding: 15px 35px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #43a047, #66bb6a);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.browse-btn:hover {
+  background: linear-gradient(90deg, #388e3c, #43a047);
+}
+
+.hero {
+  margin-top: 8%;
+}
+
+.hero-section {
+  min-height: 90vh; /* or the height of that dark background block */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero {
+  /* remove margin-top, no longer needed */
+  width: 100%;
+  max-width: 700px; /* optional, keeps card from stretching too wide */
+}
+
+.hero {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto; /* horizontal centering, no flex needed on parent */
+}
+
+.hero {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  margin-top: 60px; /* adjust this value to push down as much as you like */
+}

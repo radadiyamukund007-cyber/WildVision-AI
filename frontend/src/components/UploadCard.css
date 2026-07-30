@@ -1,0 +1,209 @@
+.upload-card {
+  background: rgba(18, 30, 24, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  border-radius: 20px;
+
+  padding: 45px 40px;
+
+  width: 520px;
+  max-width: 90%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+  color: #ffffff;
+
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.65),
+    inset 0 0 25px rgba(74, 222, 128, 0.05);
+
+  position: relative;
+  z-index: 10;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.upload-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 25px 55px rgba(0, 0, 0, 0.7),
+    0 0 30px rgba(74, 222, 128, 0.15);
+}
+
+.upload-icon {
+  font-size: 45px;
+  margin-bottom: 12px;
+
+  filter: drop-shadow(0 0 10px rgba(74, 222, 128, 0.6));
+}
+
+.upload-card h2 {
+  font-size: 32px;
+  font-weight: 800;
+
+  margin-bottom: 10px;
+
+  letter-spacing: -0.8px;
+}
+
+.subtitle {
+  font-size: 15px;
+
+  color: #4ade80;
+
+  font-weight: 600;
+
+  margin-bottom: 8px;
+}
+
+.instruction {
+  font-size: 14px;
+
+  color: #94a3b8;
+
+  margin-bottom: 25px;
+}
+
+/* =========================
+   DROP ZONE
+========================= */
+
+.drop-zone {
+  position: relative;
+
+  width: 100%;
+  max-width: 400px;
+
+  height: 260px;
+
+  margin: 20px auto 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  border: 2px dashed rgba(129, 199, 132, 0.9);
+
+  border-radius: 18px;
+
+  background: rgba(74, 222, 128, 0.05);
+
+  overflow: hidden;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.drop-zone:hover {
+  background: rgba(74, 222, 128, 0.12);
+
+  border-color: #22c55e;
+}
+
+/* =========================
+   PREVIEW IMAGE
+========================= */
+
+.preview-image {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 16px;
+
+  transition: 0.3s;
+}
+
+.drop-zone:hover .preview-image {
+  transform: scale(1.03);
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.drop-text {
+  font-size: 17px;
+
+  font-weight: 700;
+
+  color: white;
+
+  margin-bottom: 8px;
+}
+
+.file-types {
+  font-size: 13px;
+
+  color: #94a3b8;
+
+  margin-bottom: 60px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.browse-btn {
+  position: absolute;
+
+  bottom: 15px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+
+  color: white;
+
+  padding: 11px 28px;
+
+  border-radius: 12px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.35);
+
+  transition: 0.25s;
+
+  z-index: 2;
+}
+
+.browse-btn:hover {
+  transform: translateX(-50%) translateY(-2px);
+
+  box-shadow: 0 12px 25px rgba(34, 197, 94, 0.5);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .upload-card {
+    padding: 35px 20px;
+  }
+
+  .upload-card h2 {
+    font-size: 26px;
+  }
+
+  .drop-zone {
+    height: 220px;
+  }
+}
