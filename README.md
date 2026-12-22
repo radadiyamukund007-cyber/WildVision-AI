@@ -18,7 +18,7 @@ WildVision AI is an AI-powered animal recognition system that identifies animals
 
 ### Frontend
 
-_(Add your Netlify URL here)_
+https://heroic-pudding-4faa61.netlify.app/
 
 ### Backend API
 
